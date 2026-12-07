@@ -741,6 +741,15 @@ def main():
             if path.is_file() and path.suffix.lower() == ".pdf"
         )
 
+        # ONLY_TEST = [
+        #     "Specialty Systems LLC COI Package.pdf",
+        # ]
+
+        # pdf_files = [
+        #     path for path in pdf_files
+        #     if path.name in ONLY_TEST
+        # ]
+
         # For a two-package trial, temporarily uncomment this line.
         #pdf_files = pdf_files[:1]
 

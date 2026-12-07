@@ -1,0 +1,494 @@
+[
+  {
+    "id": "ENV-3101(08-04).pdf",
+    "company": "G2 Consultants, Inc. 16869 SW 65th Avenue #15 Lake Oswego, OR 97035",
+    "file": "ENV-3101(08-04).pdf",
+    "status": "NON_COMPLIANT",
+    "label": "Not provided",
+    "summary": "Definite compliance failures were found. Policy Dates Automobile Liability: Policy expired 2017-10-01 (review date 2026-11-28)",
+    "checks": {
+      "pass": 19,
+      "review": 0,
+      "missing": 5,
+      "fail": 4
+    },
+    "findings": [
+      "Policy Dates Automobile Liability: Policy expired 2017-10-01 (review date 2026-11-28)",
+      "Policy Dates Umbrella Excess: Policy expired 2017-10-01 (review date 2026-11-28)",
+      "Policy Dates General Liability: Policy expired 2017-10-01 (review date 2026-11-28)",
+      "Certificate Holder: Certificate holder does not match the required R&O entity/address: 'Lane Valente Industries\\n20 Keyland Court\\nBohemia NY 11716'",
+      "Employers Liability Each Accident: No workers' compensation / employers liability policy on the certificate",
+      "Employers Liability Disease Each Employee: No workers' compensation / employers liability policy on the certificate",
+      "Employers Liability Disease Policy Limit: No workers' compensation / employers liability policy on the certificate",
+      "Workers Compensation Statutory: No workers' compensation policy on the certificate",
+      "Additional Insured: Ongoing-operations additional-insured wording was confirmed, but completed-operations coverage was not confirmed"
+    ],
+    "extraction": {
+      "pages": 8,
+      "records": 8,
+      "certificate_holder": "Lane Valente Industries\n20 Keyland Court\nBohemia NY 11716",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations",
+        "Primary Noncontributory",
+        "Waiver Of Subrogation"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 3,
+      "groups": 1,
+      "unresolved": 0,
+      "note": "All ACORD and endorsement records were assigned to a submission group."
+    }
+  },
+  {
+    "id": "CCI MECHANICAL, INC  GL 10-27REV (Compliant).pdf",
+    "company": "CCI MECHANICAL, INC. 2345 SOUTH CCI WAY (2570 WEST) SALT LAKE CITY, UT 84119",
+    "file": "CCI MECHANICAL, INC  GL 10-27REV (Compliant).pdf",
+    "status": "HUMAN_REVIEW_REQUIRED",
+    "label": "COMPLIANT",
+    "summary": "One or more items require human judgment. Additional Insured: Additional-insured wording confirms ongoing and/or completed operations, but material restrictions require review: Additional-insured coverage may be voided by another form; Professional-services exclusion is present",
+    "checks": {
+      "pass": 27,
+      "review": 2,
+      "missing": 0,
+      "fail": 0
+    },
+    "findings": [
+      "Additional Insured: Additional-insured wording confirms ongoing and/or completed operations, but material restrictions require review: Additional-insured coverage may be voided by another form; Professional-services exclusion is present",
+      "Endorsement Restrictions: Potential material restrictions/exclusions require professional review: Professional-services exclusion is present; Additional-insured coverage may be voided by another form"
+    ],
+    "extraction": {
+      "pages": 11,
+      "records": 11,
+      "certificate_holder": "R&O CONSTRUCTION COMPANY\n933 WALL AVENUE\nOGDEN, UT 84404",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations",
+        "Primary Noncontributory",
+        "Waiver Of Subrogation"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 9,
+      "groups": 1,
+      "unresolved": 0,
+      "note": "All ACORD and endorsement records were assigned to a submission group."
+    }
+  },
+  {
+    "id": "Greenhome Specialties Inc COI Package.pdf",
+    "company": "GREENHOME SPECIALTIES, INC. 1758 S 1900 W Ste B1 West Haven UT 84401-0371",
+    "file": "Greenhome Specialties Inc COI Package.pdf",
+    "status": "HUMAN_REVIEW_REQUIRED",
+    "label": "COMPLIANT",
+    "summary": "One or more items require human judgment. Additional Insured: Additional-insured wording confirms ongoing and/or completed operations, but material restrictions require review: Professional-services exclusion is present; Sole-negligence limitation requires review",
+    "checks": {
+      "pass": 27,
+      "review": 2,
+      "missing": 0,
+      "fail": 0
+    },
+    "findings": [
+      "Additional Insured: Additional-insured wording confirms ongoing and/or completed operations, but material restrictions require review: Professional-services exclusion is present; Sole-negligence limitation requires review",
+      "Endorsement Restrictions: Potential material restrictions/exclusions require professional review: Professional-services exclusion is present; Sole-negligence limitation requires review; Professional-services exclusion is present"
+    ],
+    "extraction": {
+      "pages": 14,
+      "records": 14,
+      "certificate_holder": "R&O Construction\n933 Wall Avenue, Ste 2\nUT 84404\nOgden,",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations",
+        "Primary Noncontributory",
+        "Waiver Of Subrogation"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 10,
+      "groups": 1,
+      "unresolved": 0,
+      "note": "All ACORD and endorsement records were assigned to a submission group."
+    }
+  },
+  {
+    "id": "Meridian Engineering Inc COI Package.pdf",
+    "company": "Meridian Engineering, Inc 1628 W 11010 S South Jordan UT 84095 MERIENG-01",
+    "file": "Meridian Engineering Inc COI Package.pdf",
+    "status": "HUMAN_REVIEW_REQUIRED",
+    "label": "COMPLIANT",
+    "summary": "One or more items require human judgment. Additional Insured: Additional-insured wording confirms ongoing and/or completed operations, but material restrictions require review: Professional-services exclusion is present",
+    "checks": {
+      "pass": 27,
+      "review": 2,
+      "missing": 0,
+      "fail": 0
+    },
+    "findings": [
+      "Additional Insured: Additional-insured wording confirms ongoing and/or completed operations, but material restrictions require review: Professional-services exclusion is present",
+      "Endorsement Restrictions: Potential material restrictions/exclusions require professional review: Professional-services exclusion is present; Professional-services exclusion is present"
+    ],
+    "extraction": {
+      "pages": 35,
+      "records": 35,
+      "certificate_holder": "R&O Construction Co\n933 Wall Ave\nOgden UT 84404",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations",
+        "Primary Noncontributory",
+        "Waiver Of Subrogation"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 8,
+      "groups": 1,
+      "unresolved": 0,
+      "note": "All ACORD and endorsement records were assigned to a submission group."
+    }
+  },
+  {
+    "id": "RC HUNT ELECTRIC, INC  GL 03-27 (Compliant).pdf",
+    "company": "RC Hunt Electric, Inc DBA Hunt Electric, Inc. 1863 West Alexander Street Salt Lake City UT 84119",
+    "file": "RC HUNT ELECTRIC, INC  GL 03-27 (Compliant).pdf",
+    "status": "COMPLIANT",
+    "label": "COMPLIANT",
+    "summary": "All configured requirements were confirmed. No unresolved issue remained.",
+    "checks": {
+      "pass": 29,
+      "review": 0,
+      "missing": 0,
+      "fail": 0
+    },
+    "findings": [],
+    "extraction": {
+      "pages": 40,
+      "records": 40,
+      "certificate_holder": "R & O Construction Company\n933 Wall Avenue\nOgden UT 84044",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations",
+        "Primary Noncontributory",
+        "Waiver Of Subrogation"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 31,
+      "groups": 1,
+      "unresolved": 0,
+      "note": "All ACORD and endorsement records were assigned to a submission group."
+    }
+  },
+  {
+    "id": "RON J PETERSON CONSTRUCTION GL 07-27 (Compliant).pdf",
+    "company": "Ron J Peterson Construction Inc, RJP Investments LLC, RJP Crane, LLC 1532 S 1100 W Ogden UT 84404-5422",
+    "file": "RON J PETERSON CONSTRUCTION GL 07-27 (Compliant).pdf",
+    "status": "HUMAN_REVIEW_REQUIRED",
+    "label": "COMPLIANT",
+    "summary": "One or more items require human judgment. Additional Insured: Additional-insured wording confirms ongoing and/or completed operations, but material restrictions require review: Professional-services exclusion is present",
+    "checks": {
+      "pass": 27,
+      "review": 2,
+      "missing": 0,
+      "fail": 0
+    },
+    "findings": [
+      "Additional Insured: Additional-insured wording confirms ongoing and/or completed operations, but material restrictions require review: Professional-services exclusion is present",
+      "Endorsement Restrictions: Potential material restrictions/exclusions require professional review: Professional-services exclusion is present"
+    ],
+    "extraction": {
+      "pages": 25,
+      "records": 25,
+      "certificate_holder": "R & O CONSTRUCTION INC\n933 WALL AVE\nUT 84401\nOgden",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations",
+        "Primary Noncontributory",
+        "Waiver Of Subrogation"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 8,
+      "groups": 1,
+      "unresolved": 0,
+      "note": "All ACORD and endorsement records were assigned to a submission group."
+    }
+  },
+  {
+    "id": "State Insulation (Compliant).pdf",
+    "company": "State Drywall, Inc. dba State Insulation 4204 Production Ct Las Vegas, NV 89115",
+    "file": "State Insulation (Compliant).pdf",
+    "status": "HUMAN_REVIEW_REQUIRED",
+    "label": "COMPLIANT",
+    "summary": "One or more items require human judgment. Project Wording: Certificate names a specific project or owner; applicability must be confirmed",
+    "checks": {
+      "pass": 28,
+      "review": 1,
+      "missing": 0,
+      "fail": 0
+    },
+    "findings": [
+      "Project Wording: Certificate names a specific project or owner; applicability must be confirmed"
+    ],
+    "extraction": {
+      "pages": 12,
+      "records": 12,
+      "certificate_holder": "R&O Construction\n933 Wall Avenue\nOgden, UT 84404",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations",
+        "Primary Noncontributory",
+        "Waiver Of Subrogation"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 8,
+      "groups": 1,
+      "unresolved": 0,
+      "note": "All ACORD and endorsement records were assigned to a submission group."
+    }
+  },
+  {
+    "id": "2026-2027 Future COI (Not Compliant).pdf",
+    "company": "FUTURE INFRASTRUCTURE, LLC 1800 W BRUTON ROAD BALCH SPRINGS TEXAS TX 75180",
+    "file": "2026-2027 Future COI (Not Compliant).pdf",
+    "status": "INCOMPLETE_SUBMISSION",
+    "label": "NON_COMPLIANT",
+    "summary": "Required evidence could not be confirmed. Primary Non Contributory: No confirmed primary and non-contributory endorsement or policy provision was submitted",
+    "checks": {
+      "pass": 25,
+      "review": 0,
+      "missing": 4,
+      "fail": 0
+    },
+    "findings": [
+      "Primary Non Contributory: No confirmed primary and non-contributory endorsement or policy provision was submitted",
+      "Waiver Of Subrogation: No waiver-of-subrogation endorsement was submitted",
+      "Waiver By Coverage General Liability: Required waiver-of-subrogation evidence is missing for general_liability",
+      "Waiver By Coverage Workers Compensation: Required waiver-of-subrogation evidence is missing for workers_compensation"
+    ],
+    "extraction": {
+      "pages": 7,
+      "records": 7,
+      "certificate_holder": "24141646\nR AND O CONSTRUCTION\n933 WALL AVENUE\nOGDEN, UT 84404",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 5,
+      "groups": 1,
+      "unresolved": 0,
+      "note": "All ACORD and endorsement records were assigned to a submission group."
+    }
+  },
+  {
+    "id": "Outdoor Elements COI and Endorsements (Not Compliant).pdf",
+    "company": "OUTDOOR ELEMENTS, LLC 4895 S WAREHOUSE RD KEARNS, UT 84118",
+    "file": "Outdoor Elements COI and Endorsements (Not Compliant).pdf",
+    "status": "HUMAN_REVIEW_REQUIRED",
+    "label": "NON_COMPLIANT",
+    "summary": "One or more items require human judgment. Umbrella: Umbrella/excess each occurrence limit was not reliably extracted",
+    "checks": {
+      "pass": 24,
+      "review": 5,
+      "missing": 0,
+      "fail": 0
+    },
+    "findings": [
+      "Umbrella: Umbrella/excess each occurrence limit was not reliably extracted",
+      "Automobile Scope: Auto coverage does not show owned; a scheduled-autos endorsement may need review",
+      "Project Wording: Certificate names a specific project or owner; applicability must be confirmed",
+      "Additional Insured: Additional-insured wording confirms ongoing and/or completed operations, but material restrictions require review: Professional-services exclusion is present",
+      "Endorsement Restrictions: Potential material restrictions/exclusions require professional review: Professional-services exclusion is present; Professional-services exclusion is present"
+    ],
+    "extraction": {
+      "pages": 7,
+      "records": 7,
+      "certificate_holder": "R&O CONSTRUCTION\n933 WALL AVENUE, SUITE #2\nOGDEN, UT 84404",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations",
+        "Primary Noncontributory",
+        "Waiver Of Subrogation"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 6,
+      "groups": 1,
+      "unresolved": 0,
+      "note": "All ACORD and endorsement records were assigned to a submission group."
+    }
+  },
+  {
+    "id": "RW Plumbing & Heating COI Package.pdf",
+    "company": "RW Plumbing & Heating 4506 W 5375 S Hooper, UT 84315",
+    "file": "RW Plumbing & Heating COI Package.pdf",
+    "status": "INCOMPLETE_SUBMISSION",
+    "label": "NON_COMPLIANT",
+    "summary": "Required evidence could not be confirmed. Additional Insured: Ongoing-operations additional-insured wording was confirmed, but completed-operations coverage was not confirmed",
+    "checks": {
+      "pass": 28,
+      "review": 0,
+      "missing": 2,
+      "fail": 0
+    },
+    "findings": [
+      "Additional Insured: Ongoing-operations additional-insured wording was confirmed, but completed-operations coverage was not confirmed",
+      "Submission Documents: Related endorsements were grouped, but no matching ACORD 25 certificate was found."
+    ],
+    "extraction": {
+      "pages": 13,
+      "records": 13,
+      "certificate_holder": "R&O Construction\n933 Wall Avenue, Ste 2\nOgden, UT 84404",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations",
+        "Primary Noncontributory",
+        "Waiver Of Subrogation"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 5,
+      "groups": 2,
+      "unresolved": 0,
+      "note": "All records were assigned, but the package produced 2 submission groups."
+    }
+  },
+  {
+    "id": "RW Plumbing & Heating_2627 Master_11-2-2026_303554884 (Not Compliant).pdf",
+    "company": "RW Plumbing & Heating 4506 W 5375 S Hooper, UT 84315",
+    "file": "RW Plumbing & Heating_2627 Master_11-2-2026_303554884 (Not Compliant).pdf",
+    "status": "INCOMPLETE_SUBMISSION",
+    "label": "NON_COMPLIANT",
+    "summary": "Required evidence could not be confirmed. Additional Insured: Ongoing-operations additional-insured wording was confirmed, but completed-operations coverage was not confirmed",
+    "checks": {
+      "pass": 28,
+      "review": 0,
+      "missing": 2,
+      "fail": 0
+    },
+    "findings": [
+      "Additional Insured: Ongoing-operations additional-insured wording was confirmed, but completed-operations coverage was not confirmed",
+      "Submission Documents: Related endorsements were grouped, but no matching ACORD 25 certificate was found."
+    ],
+    "extraction": {
+      "pages": 13,
+      "records": 13,
+      "certificate_holder": "R&O Construction\n933 Wall Avenue, Ste 2\nOgden, UT 84404",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations",
+        "Primary Noncontributory",
+        "Waiver Of Subrogation"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 5,
+      "groups": 2,
+      "unresolved": 0,
+      "note": "All records were assigned, but the package produced 2 submission groups."
+    }
+  },
+  {
+    "id": "Specialty Systems LLC COI Package.pdf",
+    "company": "Specialty Systems, LLC 4735 Cherry St Murray UT 84123-3608",
+    "file": "Specialty Systems LLC COI Package.pdf",
+    "status": "NON_COMPLIANT",
+    "label": "NON_COMPLIANT",
+    "summary": "Definite compliance failures were found. Automobile Scope: Auto coverage does not show owned, hired; a scheduled-autos endorsement may need review",
+    "checks": {
+      "pass": 26,
+      "review": 1,
+      "missing": 0,
+      "fail": 1
+    },
+    "findings": [
+      "Automobile Scope: Auto coverage does not show owned, hired; a scheduled-autos endorsement may need review",
+      "Policy Dates Automobile Liability: Policy expired 2026-11-26 (review date 2026-11-28)"
+    ],
+    "extraction": {
+      "pages": 10,
+      "records": 10,
+      "certificate_holder": "R&O Construction\n933 Wall Ave\nUT 84404-4800\nOgden",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations",
+        "Primary Noncontributory",
+        "Waiver Of Subrogation"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 8,
+      "groups": 1,
+      "unresolved": 0,
+      "note": "All ACORD and endorsement records were assigned to a submission group."
+    }
+  },
+  {
+    "id": "Supreme Fire Protection (Not Compliant).pdf",
+    "company": "Supreme Fire Protection, LLC 4710 W Dewey Dr Suite 132 Las Vegas NV 89118",
+    "file": "Supreme Fire Protection (Not Compliant).pdf",
+    "status": "NON_COMPLIANT",
+    "label": "NON_COMPLIANT",
+    "summary": "Definite compliance failures were found. Employers Liability Each Accident: E.L. each accident limit was not reliably extracted",
+    "checks": {
+      "pass": 20,
+      "review": 4,
+      "missing": 2,
+      "fail": 2
+    },
+    "findings": [
+      "Employers Liability Each Accident: E.L. each accident limit was not reliably extracted",
+      "Employers Liability Disease Each Employee: E.L. disease each employee limit was not reliably extracted",
+      "Employers Liability Disease Policy Limit: E.L. disease policy limit 50,000 is below 1,000,000",
+      "Workers Compensation Statutory: No workers' compensation policy on the certificate",
+      "Certificate Holder: Certificate holder does not match the required R&O entity/address: 'R & O Construction\\n6787 Spencer Street\\nLas Vegas NV 89119'",
+      "Additional Insured: Ongoing and completed operations were found, but limitations require review: CG 20 10 04 13, CG 20 37 04 13",
+      "Primary Non Contributory: No confirmed primary and non-contributory endorsement or policy provision was submitted",
+      "Endorsement Restrictions: Potential material restrictions/exclusions require professional review: Vicarious-liability limitation requires review"
+    ],
+    "extraction": {
+      "pages": 9,
+      "records": 9,
+      "certificate_holder": "R & O Construction\n6787 Spencer Street\nLas Vegas NV 89119",
+      "evidence": [
+        "Additional Insured",
+        "Completed Operations",
+        "Ongoing Operations",
+        "Waiver Of Subrogation"
+      ]
+    },
+    "association": {
+      "acord_25": 1,
+      "endorsements": 6,
+      "groups": 1,
+      "unresolved": 0,
+      "note": "All ACORD and endorsement records were assigned to a submission group."
+    }
+  }
+]

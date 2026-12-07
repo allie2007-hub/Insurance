@@ -1274,6 +1274,15 @@ def find_named_projects(description):
         upper
     ))
 
+    specific_match = re.search(
+    r"\b(PROJECT|JOB|RE:|LOCATION)\s*(NAME|#|NO\.?|:)",
+        upper
+    )
+
+    if specific_match:
+        start = max(0, specific_match.start() - 60)
+        end = min(len(description), specific_match.end() + 150)
+
     return {
         "blanket_wording": blanket,
         "names_specific_project": specific,

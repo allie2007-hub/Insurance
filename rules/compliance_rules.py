@@ -551,8 +551,13 @@ def validate_certificate_holder(acord_schema: dict[str, Any]):
     return _result("REVIEW_REQUIRED", "Certificate holder was not reliably extracted", requirement_id="CERTIFICATE-HOLDER", severity="HIGH")
 
 
+
 def validate_project_wording(acord_schema: dict[str, Any], rule_set: dict[str, Any], submission_context: dict[str, Any]):
     wording = acord_schema.get("project_wording") or {}
+
+    print("\nDEBUG PROJECT WORDING")
+    print("Project wording:", wording)
+
     config = _required(rule_set, "project_wording", {}) or {}
     specific_required = bool(config.get("specific_project_required"))
     if specific_required:
