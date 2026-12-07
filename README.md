@@ -190,7 +190,5 @@ Some additional folders and files support sample inputs and development utilitie
 This prototype was developed by **Team 8** for **R&O Construction** as a final academic project.
 
 Handoff materials should include the final repository, project report, setup instructions, test results, known limitations, and a secure process for obtaining Azure access. The team welcomes follow-up questions or clarification after the project ends.
-
 ---
 
-**Before giving this README to R&O:** Verify every command on a clean checkout, document the actual input/output paths, add any missing dependency files, and check the repository and Git history for credentials or confidential insurance documents.
